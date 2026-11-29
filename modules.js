@@ -1,0 +1,1 @@
+window.TRAINING_MODULES = [{"number": 1, "title": "Comprendre comment fonctionne une IA", "count": 33}, {"number": 2, "title": "Piloter l’outil", "count": 35}, {"number": 3, "title": "Construire son outil", "count": 30}, {"number": 4, "title": "Les bons réflexes au quotidien", "count": 24}];

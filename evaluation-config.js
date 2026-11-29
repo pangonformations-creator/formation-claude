@@ -1,0 +1,1 @@
+window.MG_EVALUATION = {"salt":"2gV+7/s4HpZKgXsPFwXK3Q==","iv":"ZPSy5oLkIBg+/GPT","data":"thNFPaUkXNA9GOUvWprgZlJYZujRTZGg+YaCnTTvmWM1PBGAa0w/kSACFFnCa3a/rdcwdsEzTiybnxmnnTf7MMYn545r7ni2BTEc9V8c5ORT4AJvEEeWHwPyOzASncmll8vhyJAjldZqnI5M6Urqrm0UBQ==","iterations":600000};
